@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+database/*.db
+database/*.db-wal
+database/*.db-shm
+reports/*.pdf
+__pycache__/
+*.pyc
+.pytest_cache/
